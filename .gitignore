@@ -1,0 +1,6 @@
+*.webp
+*.jpg
+*.png
+__vscode__
+.vscode
+__pycache__
